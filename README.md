@@ -86,3 +86,7 @@ Fixed in 8.2.36, 8.3.37, 8.4.28, 8.5.13.
 ## Corrections
 
 Open an issue with the CVE ID and a link to a primary source.
+
+## License
+
+[CC BY 4.0](LICENSE). Credit "php-vuln-watch" and link to this repository. The linked advisories and other third-party material keep their own terms.
